@@ -32,6 +32,14 @@
 
 import streamlit as st
 import pandas as pd
+
+import sys
+import importlib.util
+
+print("Python executable:", sys.executable)
+print("Python version:", sys.version)
+print("Joblib spec:", importlib.util.find_spec("joblib"))
+
 import joblib
 
 # Загружаем обученную модель
